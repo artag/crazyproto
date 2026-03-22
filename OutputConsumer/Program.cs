@@ -47,7 +47,7 @@ internal class Program
                 var key = int.Parse(result.Message.Key, CultureInfo.InvariantCulture);
                 if (lockList.IsLocked(key))
                 {
-                    Console.WriteLine($"[Locked]: by {key}");
+                    Console.WriteLine($"!!! [Locked]: by {key}");
                     continue;
                 }
 
